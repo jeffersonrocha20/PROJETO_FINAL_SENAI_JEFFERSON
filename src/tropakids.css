@@ -1,0 +1,280 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f8f8;
+}
+
+
+header {
+    background-color: #ff7a00;
+    color: white;
+    padding: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.logo-esquerda img,
+.logo-direita img {
+    width: 100px;
+}
+
+
+.texto-header {
+    text-align: center;
+    flex: 1;
+}
+
+
+.texto-header h1 {
+    font-size: 40px;
+}
+
+
+.texto-header p {
+    font-size: 18px;
+}
+
+
+nav {
+    background-color: #FFFF00;
+    padding: 15px;
+    text-align: center;
+}
+
+
+nav a {
+    color: black;
+    text-decoration: none;
+    margin: 15px;
+}
+
+
+.banner {
+    background-color: #ffe4b5;
+    text-align: center;
+    padding: 50px;
+}
+
+
+.banner h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+
+.produtos {
+    display: block;
+    justify-content: center;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+
+.card {
+    background-color: white;
+    width: 250px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+}
+
+
+.card img {
+    width: 100%;
+}
+
+
+.card h3 {
+    margin: 15px;
+}
+
+
+.card p {
+    font-size: 20px;
+    color: green;
+}
+
+
+button {
+    margin-top: 15px;
+    background-color: #ff7a00;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+
+button:hover {
+    background-color: #cc6200;
+}
+footer {
+    background-color: #333;
+    color: white;
+    padding: 40px 20px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.footer-coluna {
+    margin: 20px;
+}
+
+.footer-coluna h3 {
+    margin-bottom: 15px;
+}
+
+.footer-coluna ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-coluna li {
+    margin-bottom: 10px;
+}
+
+.footer-coluna a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-coluna a:hover {
+    color: #ffcc66;
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 30px;
+    border-top: 1px solid #555;
+    padding-top: 20px;
+}
+.redes-sociais a {
+    color: white;
+    font-size: 35px;
+    margin-right: 15px;
+    text-decoration: none;
+}
+
+
+.redes-sociais a:hover {
+    color: #ffcc66;
+}
+.carrinho {
+    position: fixed;
+    top: 0;
+    right: -350px;
+    width: 320px;
+    height: 100vh;
+    background-color: white;
+    box-shadow: -3px 0 10px rgba(0, 0, 0, 0.2);
+    padding: 25px;
+    box-sizing: border-box;
+    transition: right 0.3s ease;
+    z-index: 1000;
+}
+
+.carrinho.aberto {
+    right: 0;
+}
+
+#fechar-carrinho {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    margin: 0;
+    padding: 5px;
+    border: none;
+    background: none;
+    color: black;
+    font-size: 20px;
+    cursor: pointer;
+}
+.carrinho h2 {
+    margin-top: 20px;
+}
+
+#itens-carrinho {
+    margin-top: 25px;
+}
+
+.total-carrinho {
+    position: absolute;
+    bottom: 25px;
+    left: 25px;
+    right: 25px;
+    padding-top: 15px;
+    border-top: 1px solid #ddd;
+}
+#abrir-carrinho {
+    margin-left: auto;
+    font-size: 22px;
+    position: relative;
+}
+
+#contador-carrinho {
+    font-size: 12px;
+    position: absolute;
+    top: -8px;
+    right: -10px;
+    background-color: #000;
+    color: white;
+    border-radius: 50%;
+    width: 18px;
+    height: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#abrir-carrinho {
+    margin-left: auto;
+    position: relative;
+    background: none;
+    color: black;
+    font-size: 22px;
+    padding: 5px;
+}
+
+#contador-carrinho {
+    position: absolute;
+    top: -5px;
+    right: -8px;
+    background-color: red;
+    color: white;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    font-size: 11px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#itens-carrinho > div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+#itens-carrinho > div span {
+    text-align: left;
+}
+
+#itens-carrinho > div button {
+    margin-top: 0;
+    padding: 5px 8px;
+}
